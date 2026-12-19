@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>One Month Anniversary ♡</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+Myanmar:wght@400;500;600;700&display=swap');
+:root{--pink:#ff5f9e;--deep:#bd326d;--ink:#71334f}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:'Noto Sans Myanmar','DM Sans',sans-serif;color:var(--ink);overflow-x:hidden;background:radial-gradient(circle at 15% 15%,#fff 0 3%,transparent 25%),radial-gradient(circle at 85% 20%,#ffd8e8 0 5%,transparent 28%),linear-gradient(135deg,#ffe7f0,#ffd1e2 48%,#f8b9d1)}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.28;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:24px 24px}
+.wrap{position:relative;z-index:1;min-height:100vh;display:grid;place-items:center;padding:34px 16px}
+.card{width:min(720px,100%);position:relative;padding:clamp(24px,5vw,52px);border:1px solid rgba(255,255,255,.8);border-radius:30px;background:rgba(255,255,255,.68);box-shadow:0 25px 80px rgba(167,55,103,.18),inset 0 1px 0 #fff;backdrop-filter:blur(14px);text-align:center}
+.topline{font-family:'DM Sans',sans-serif;letter-spacing:3px;text-transform:uppercase;font-size:11px;color:#c65b87;font-weight:700}
+h1{font-family:'DM Sans','Noto Sans Myanmar',sans-serif;font-size:clamp(31px,7vw,54px);line-height:1.1;margin:14px 0 10px;color:#b8326c;letter-spacing:-1.5px}
+.sub{font-size:15px;color:#9c5472;margin:0 0 26px}
+.flower{font-size:30px;margin:8px 0 18px;filter:drop-shadow(0 5px 8px #f4a8c5)}
+.envelope-area{margin:18px auto 22px;display:flex;justify-content:center}
+.envelope{position:relative;width:180px;height:118px;border:0;background:transparent;cursor:pointer;filter:drop-shadow(0 12px 14px rgba(181,56,111,.2));transition:transform .25s}
+.envelope:hover{transform:translateY(-5px) scale(1.03)}
+.env-body{position:absolute;inset:20px 0 0;background:linear-gradient(145deg,#ff8bb7,#e84e8b);border-radius:8px 8px 14px 14px;overflow:hidden}
+.env-body:before,.env-body:after{content:"";position:absolute;bottom:0;width:0;height:0;border-style:solid}
+.env-body:before{left:0;border-width:0 90px 78px 0;border-color:transparent transparent #f66b9f transparent}
+.env-body:after{right:0;border-width:0 0 78px 90px;border-color:transparent transparent #ff9abd transparent}
+.flap{position:absolute;z-index:2;top:20px;left:0;width:0;height:0;border-left:90px solid transparent;border-right:90px solid transparent;border-top:65px solid #ffb0ca;transform-origin:top;transition:transform .65s}
+.seal{position:absolute;z-index:3;top:62px;left:76px;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:#fff0f6;color:#d83f7d;font-size:15px;box-shadow:0 2px 8px #c84b7a55}
+.envelope.open .flap{transform:rotateX(180deg);z-index:0}
+.hint{font-size:13px;color:#a75b7b;margin:0 0 18px}
+.letter{display:none;text-align:left;margin:22px auto 0;padding:clamp(20px,4vw,34px);max-width:590px;border-radius:20px;background:linear-gradient(145deg,#fffafd,#fff0f6);border:1px solid #ffd0e1;box-shadow:0 10px 35px #c84b7a12;animation:rise .7s ease both}
+.letter.show{display:block}
+.letter h2{text-align:center;font-family:'DM Sans','Noto Sans Myanmar',sans-serif;color:#c43c76;font-size:22px;margin:0 0 20px}
+.letter p{font-size:15px;line-height:2.05;margin:0 0 15px;white-space:normal}
+.sign{text-align:center;color:#c04478;font-weight:700;margin-top:20px!important}
+.footer{font-family:'DM Sans',sans-serif;font-size:11px;letter-spacing:1.5px;color:#bd7291;margin-top:25px}
+.spark{position:fixed;z-index:0;pointer-events:none;color:#fff;opacity:.7;animation:float 8s linear infinite}
+@keyframes float{0%{transform:translateY(105vh) rotate(0deg);opacity:0}15%{opacity:.75}100%{transform:translateY(-15vh) rotate(35deg);opacity:0}}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:480px){.card{border-radius:24px}.letter p{font-size:14px;line-height:2}.sub{font-size:13px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <main class="card">
+    <div class="topline">A little celebration of us</div>
+    <h1>One Month<br>Anniversary</h1>
+    <p class="sub">Happy 1 Month Anniversary ပါ ချစ်။</p>
+    <div class="flower">🌷 ♡ 🌷</div>
+    <div class="envelope-area">
+      <button class="envelope" id="envelope" aria-label="Open your letter" onclick="openLetter()">
+        <span class="env-body"></span><span class="flap"></span><span class="seal">♥</span>
+      </button>
+    </div>
+    <p class="hint" id="hint">စာလေးဖတ်ဖို့ စာအိတ်လေးကို နှိပ်လိုက်ပါ ♡</p>
+    <article class="letter" id="letter">
+      <h2>To My Love ♡</h2>
+      <p>Happy 1 Month Anniversary ပါ ချစ်။</p>
+      <p>နိုဝင်ဘာလ ၂၀ ရက်နေ့ ည ၉ နာရီ ၅၄ မိနစ်ဆိုတဲ့ အချိန်လေးကစပြီး တို့နှစ်ယောက်ရဲ့ ဇာတ်လမ်းလေး စတင်ခဲ့တာ အခုဆို တစ်လတောင် ပြည့်သွားပြီနော်။ ဒီတစ်လတာ အချိန်လေးက တိုတောင်းတယ်လို့ ထင်ရပေမယ့် ချစ်နဲ့အတူ ဖြတ်သန်းရတဲ့ အခိုက်အတန့်တိုင်းက တန်ဖိုးရှိပြီး ပျော်ရွှင်စရာတွေချည်းပါပဲ။ ချစ်ကို ဘယ်လောက်ထိ အရမ်းချစ်လဲဆိုတာ စကားလုံးတွေနဲ့တောင် ဖော်ပြလို့ မလုံလောက်နိုင်ပါဘူး။</p>
+      <p>ဒီတစ်လအတွင်းမှာ အလိုမကျတာလေးတွေ ရှိခဲ့ရင် ဒါမှမဟုတ် စိတ်ပင်ပန်းစေခဲ့တာမျိုးတွေ ရှိခဲ့ရင် တကယ်ကို တောင်းပန်ပါတယ်နော်။ ရည်ရွယ်ချက်ရှိရှိ စိတ်ဆင်းရဲအောင် လုပ်ခဲ့တာမျိုး မဟုတ်ဘဲ အရမ်းချစ်မိသွားလို့ ဖြစ်ခဲ့ရတာတွေမို့ နားလည်ပေးပါ။</p>
+      <p>ရှေ့ဆက်ရမယ့် နေ့ရက်တိုင်းမှာလည်း အခုလိုပဲ အမြဲတမ်း နားလည်မှုတွေနဲ့ လက်တွဲသွားချင်တယ်။ ဘယ်လိုအခြေအနေပဲ ကြုံရပါစေ အမြဲတမ်း ချစ်ပေးနေဖို့ပဲ တောင်းဆိုပါရစေ။ တစ်လပြည့်ကနေစပြီး နောင်နှစ်ပေါင်းများစွာတိုင်အောင် အတူတူ ရှိသွားကြမယ်နော် ချစ်။</p>
+      <p class="sign">With all my love ♡</p>
+    </article>
+    <div class="footer">MADE WITH LOVE · 20 NOVEMBER</div>
+  </main>
+</div>
+<script>
+function openLetter(){
+  document.getElementById('envelope').classList.add('open');
+  document.getElementById('letter').classList.add('show');
+  document.getElementById('hint').textContent='A little message, just for you ♡';
+  document.getElementById('letter').scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+for(let i=0;i<15;i++){
+  const s=document.createElement('span');s.className='spark';s.textContent=i%2?'♡':'✦';
+  s.style.left=(Math.random()*100)+'%';s.style.animationDelay=(Math.random()*8)+'s';
+  s.style.animationDuration=(7+Math.random()*7)+'s';s.style.fontSize=(10+Math.random()*17)+'px';
+  document.body.appendChild(s);
+}
+</script>
+</body>
+</html>
